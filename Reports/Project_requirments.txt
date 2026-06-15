@@ -1,0 +1,17 @@
+Project Title:
+
+Retail Sales Performance Analysis
+
+Objective:
+
+To analyze retail sales data and identify key insights related to sales, profit, customers, products, and regional performance in order to support better business decision-making.
+
+Business Questions :
+
+What is the total sales and total profit?
+Which regions generate the highest sales and profit?
+Which product categories perform the best?
+Which products are causing losses?
+Who are the top customers by sales?
+How do discounts affect profit?
+What are the monthly sales trends?
